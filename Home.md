@@ -13,7 +13,7 @@ Grab the respective **Server Pack** from the [files section](https://www.cursefo
 - To start the server, run the `forge-1.16.5-36.2.8.jar` with Java 8  
 The recommended launch command is as follows: (terminal/bash/cmd)  
 ```
-java -jar forge-1.16.5-36.2.8.jar -XX:+UseG1GC -Xmx8G -Xms8G -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
+java -Xmx8G -Xms8G -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent0 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M -XX:+UseG1GC -jar forge-1.16.5-36.2.8.jar nogui
 ```
 <br><br>
 ### Client Pack Updates:
