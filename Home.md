@@ -4,7 +4,7 @@ Useful information for players and admins:
 
 ### Client Installation:
 Use your favourite Modpack launcher to install Above and Beyond:  
-- Some available launchers are: Curse/Overwolf, GDLauncher, MultiMC and ATLauncher
+- Some available launchers are: [Curse/Overwolf](https://curseforge.overwolf.com/), [GDLauncher](https://gdevs.io/), [MultiMC](https://multimc.org/) and [ATLauncher](https://atlauncher.com/)
 - Make sure to use Java version 8 (1.8.x) for this Modpack
 <br><br>
 ### Server Installation:
