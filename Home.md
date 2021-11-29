@@ -17,8 +17,13 @@ java -Xmx8G -Xms8G -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperim
 ```
 <br><br>
 ### Client Pack Updates:
-Use your launcher to install the new pack version as a **new separate instance**.
-- Transfer the `saves` folder, `options.txt` and `servers.dat` from your old pack folder to the new one.
+Use your launcher to install the new pack version as a **new separate instance**. Transfer the following files/folders from your old instance using a file explorer:
+- The `saves` folder to keep singleplayer worlds
+- `options.txt` to keep your Game Settings & Keybinds
+- `servers.dat` for any stored multiplayer servers 
+- `local` folder to keep FTB map data
+- `schematics` folder to keep any Create Schematics you created
+
 <br><br>
 ### Server Pack Updates:
 Grab the new **Server Pack** from the [files section](https://www.curseforge.com/minecraft/modpacks/create-above-and-beyond/files).
