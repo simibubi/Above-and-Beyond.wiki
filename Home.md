@@ -31,3 +31,4 @@ Grab the new **Server Pack** from the [files section](https://www.curseforge.com
 - Delete only the folders from the server which are included in the new serverpack. (such as `kubejs`, `config`, `mods`, etc.) 
 - Add the folders from the serverpack.
 - Start the server back up.
+> Note: Version 1.3 uses a newer version of Forge. This is important for your servers' security. To update forge delete `forge-[...].jar`, `minecraft_server.jar` & the `libraries` folder. Then run the installer shipped with 1.3's server pack.
